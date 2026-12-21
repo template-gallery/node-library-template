@@ -61,7 +61,7 @@
     "utf-8-validate": "5.0.10"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=14"
   },
   "packageManager": "pnpm@10.34.9"
 }
