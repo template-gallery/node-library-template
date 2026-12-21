@@ -38,7 +38,7 @@ deno install npm:@heyq02/node-library-template
 <!-- automd:file src="./src/example.ts" code -->
 
 ```ts [example.ts]
-import { add } from '@heyq02/node-library-template'
+import { add } from './index.js'
 
 add(1, 2)
 ```

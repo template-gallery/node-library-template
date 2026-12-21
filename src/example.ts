@@ -1,3 +1,3 @@
-import { add } from '@heyq02/node-library-template'
+import { add } from './index.js'
 
 add(1, 2)
