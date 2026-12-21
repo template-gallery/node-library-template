@@ -1,0 +1,19 @@
+vite.config.ts
+  s_80b0f31b93be54::t_0f07ff7664a188 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "ec82a3c0703a205ca5d10fc1b14a70bf063cc9d1",
+  "prompts": {},
+  "sessions": {
+    "s_80b0f31b93be54": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8266faaa-ecf5-4f4f-a9ea-3294c5a9f6e6",
+        "model": "default"
+      },
+      "human_author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
