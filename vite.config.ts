@@ -6,6 +6,7 @@ export default liangmi({
     exports: true,
     fixedExtension: false,
     format: ['esm', 'cjs'],
+    platform: 'neutral',
     publint: true,
     target: 'es2015',
     unused: true
