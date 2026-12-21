@@ -2,6 +2,7 @@ name: Release Commit
 
 on:
   push:
+    branches: [main]
 
 jobs:
   test:
