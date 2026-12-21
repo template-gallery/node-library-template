@@ -1,0 +1,21 @@
+package.json
+  s_80b0f31b93be54::t_7b61e5e61d52d5 6-8
+  s_80b0f31b93be54::t_0f268f63046dc7 3-5
+  s_80b0f31b93be54::t_4c8f547911c6c9 9-11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "6b33ca18090dbb93b798abbc328edad89cf795f2",
+  "prompts": {},
+  "sessions": {
+    "s_80b0f31b93be54": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "8266faaa-ecf5-4f4f-a9ea-3294c5a9f6e6",
+        "model": "default"
+      },
+      "human_author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
