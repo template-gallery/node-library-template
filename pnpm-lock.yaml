@@ -4,6 +4,9 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  utf-8-validate: 5.0.10
+
 patchedDependencies:
   automd@0.4.3:
     hash: bf2ed026db125daa0b65f02af76062d5329e217d6640ddd39aff7a3b39ba6467
@@ -1601,7 +1604,7 @@ packages:
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
+      utf-8-validate: 5.0.10
     peerDependenciesMeta:
       bufferutil:
         optional: true

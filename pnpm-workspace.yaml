@@ -1,4 +1,6 @@
 allowBuilds:
   '@parcel/watcher': true
+overrides:
+  utf-8-validate: 5.0.10
 patchedDependencies:
   automd@0.4.3: patches/automd@0.4.3.patch
