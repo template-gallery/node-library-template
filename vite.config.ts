@@ -4,7 +4,7 @@ export default liangmi({
   pack: {
     attw: true,
     banner:
-      "// _______________________________________\n//     _     _   _____    _     _    ____ \n//     /    /    /    '   |    /    /     \n// ---/___ /----/__-------|---/----/___---\n//   /    /    /          |  /         )  \n// _/____/____/____ ______|_/____(____/___\n//                         /              \n//                     (_ /               ",
+      '// Copyright (c) 2026-present HEY5. All Rights Reserved.\n// SPDX-License-Identifier: MIT',
     exports: true,
     fixedExtension: false,
     footer: '// Made with ❤️ by <a href="https://github.com/heyq02">HEY5</a>',
