@@ -7,8 +7,17 @@
     "nodejs",
     "vite-plus-starter"
   ],
+  "homepage": "https://github.com/template-gallery/node-library-template#readme",
+  "bugs": {
+    "url": "https://github.com/template-gallery/node-library-template",
+    "email": "heyq02@icloud.com"
+  },
   "license": "MIT",
-  "repository": "template-gallery/node-library-template",
+  "author": "HEY5 <heyq02@icloud.com> (https://heyq02.com/)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/template-gallery/node-library-template.git"
+  },
   "files": [
     "dist"
   ],
