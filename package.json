@@ -1,6 +1,6 @@
 {
   "name": "@heyq02/node-library-template",
-  "version": "0.0.6",
+  "version": "0.0.7",
   "description": "This is a minimum template for developing Node.js package.",
   "keywords": [
     "library",
