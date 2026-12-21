@@ -13,12 +13,9 @@ This is a minimum template for developing Npm package.
 
 ## Install
 
-<!-- automd:pm-install -->
+<!-- automd:pm-install auto=false -->
 
 ```sh
-# ✨ Auto-detect
-npx nypm install @heyq02/node-library-template
-
 # npm
 npm install @heyq02/node-library-template
 
