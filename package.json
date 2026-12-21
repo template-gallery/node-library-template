@@ -1,0 +1,63 @@
+{
+  "name": "@heyq02/node-library-template",
+  "version": "0.0.0",
+  "description": "This is a minimum template for developing Node.js package.",
+  "keywords": [
+    "library",
+    "nodejs",
+    "vite-plus-starter"
+  ],
+  "license": "MIT",
+  "repository": "template-gallery/node-library-template",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.cts",
+  "typesVersions": {
+    "<4.7": {
+      "*": [
+        "./dist/index.d.ts"
+      ]
+    }
+  },
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "check": "vp check",
+    "coverage": "vp test --coverage",
+    "example": "vpx ./src/example.ts",
+    "lint": "vp check",
+    "prepublishOnly": "vp run build",
+    "test": "vp test run",
+    "typecheck": "vp check"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/core": "0.18.5",
+    "@liangmi/vp-config": "1.1.1",
+    "@tsconfig/node24": "24.0.6",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "automd": "0.4.3",
+    "publint": "0.3.25",
+    "typescript": "7.1.2",
+    "unplugin-unused": "0.6.0",
+    "vite-plus": "1.11.1"
+  },
+  "overrides": {
+    "utf-8-validate": "5.0.10"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "pnpm@10.34.9"
+}

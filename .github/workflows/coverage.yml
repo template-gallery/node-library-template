@@ -1,0 +1,10 @@
+name: Coverage
+
+on:
+  push:
+
+jobs:
+  test:
+    uses: sxzz/workflows/.github/workflows/coverage.yml@main
+    permissions:
+      id-token: write
