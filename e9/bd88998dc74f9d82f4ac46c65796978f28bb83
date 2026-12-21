@@ -1,0 +1,14 @@
+vite.config.ts
+  h_a57efa94f24ca5 6-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e9bd88998dc74f9d82f4ac46c65796978f28bb83",
+  "prompts": {},
+  "humans": {
+    "h_a57efa94f24ca5": {
+      "author": "heyongqi10 <heyongqi10@jd.com>"
+    }
+  }
+}
