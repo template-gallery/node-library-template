@@ -4,6 +4,11 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+patchedDependencies:
+  automd@0.4.3:
+    hash: bf2ed026db125daa0b65f02af76062d5329e217d6640ddd39aff7a3b39ba6467
+    path: patches/automd@0.4.3.patch
+
 importers:
 
   .:
@@ -25,7 +30,7 @@ importers:
         version: 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
       automd:
         specifier: 0.4.3
-        version: 0.4.3(magicast@0.5.5)
+        version: 0.4.3(patch_hash=bf2ed026db125daa0b65f02af76062d5329e217d6640ddd39aff7a3b39ba6467)(magicast@0.5.5)
       publint:
         specifier: 0.3.25
         version: 0.3.25
@@ -2220,7 +2225,7 @@ snapshots:
       estree-walker: 3.0.3
       js-tokens: 10.0.3
 
-  automd@0.4.3(magicast@0.5.5):
+  automd@0.4.3(patch_hash=bf2ed026db125daa0b65f02af76062d5329e217d6640ddd39aff7a3b39ba6467)(magicast@0.5.5):
     dependencies:
       '@parcel/watcher': 2.6.0
       c12: 3.3.4(magicast@0.5.5)

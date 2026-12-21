@@ -1,2 +1,4 @@
 allowBuilds:
   '@parcel/watcher': true
+patchedDependencies:
+  automd@0.4.3: patches/automd@0.4.3.patch

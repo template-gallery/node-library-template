@@ -1,10 +1,11 @@
 # node-library-template
 
-<!-- automd:badges license -->
+<!-- automd:badges license bundlejs -->
 
-[![npm version](https://img.shields.io/npm/v/@heyq02/node-library-template)](https://npmjs.com/package/@heyq02/node-library-template)
-[![npm downloads](https://img.shields.io/npm/dm/@heyq02/node-library-template)](https://npm.chart.dev/@heyq02/node-library-template)
-[![license](https://img.shields.io/github/license/template-gallery/node-library-template)](https://github.com/template-gallery/node-library-template/blob/main/LICENSE)
+[![npm version](https://npmx.dev/api/registry/badge/version/@heyq02/node-library-template)](https://npmjs.com/package/@heyq02/node-library-template)
+[![npm downloads](https://npmx.dev/api/registry/badge/downloads/@heyq02/node-library-template)](https://npm.chart.dev/@heyq02/node-library-template)
+[![bundle size](https://npmx.dev/api/registry/badge/size/@heyq02/node-library-template)](https://bundlejs.com/?q=@heyq02/node-library-template)
+[![license](https://npmx.dev/api/registry/badge/license/@heyq02/node-library-template)](https://github.com/template-gallery/node-library-template/blob/main/LICENSE)
 
 <!-- /automd -->
 
