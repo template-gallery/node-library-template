@@ -1,3 +1,14 @@
-import React from 'react'
+import React, { useState } from 'react'
 
-export const ReactComponent: React.FC = () => <div>React Component</div>
+import './index.less'
+
+export const ReactComponent: React.FC = () => {
+  const [count, setCount] = useState(0)
+  return (
+    <div>
+      React Component
+      <button onClick={() => setCount(count + 1)}>Click me</button>
+      <p>Count: {count}</p>
+    </div>
+  )
+}
