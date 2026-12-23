@@ -1,1 +1,1 @@
-export { default as VueComponent } from './index.vue'
+export { default as VueComponent } from './VueComponent.vue'
