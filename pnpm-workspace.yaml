@@ -3,4 +3,5 @@ allowBuilds:
 overrides:
   utf-8-validate: 5.0.10
 packages:
+  - 'apps/*'
   - 'packages/*'
