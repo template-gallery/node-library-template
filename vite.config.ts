@@ -11,7 +11,7 @@ export default liangmi({
       },
       'build:vue': {
         command: 'vp run @heyq02/vue-library-template#build'
-      },
+      }
     }
   }
 })
