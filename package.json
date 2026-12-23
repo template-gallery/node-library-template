@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "vp run build:node && vp run build:vue && vp run build:react",
+    "build": "vp run build:node-lib && vp run build:vue-lib && vp run build:react-lib",
     "check": "vp check",
     "coverage": "vp test --coverage",
     "lint": "vp check",
