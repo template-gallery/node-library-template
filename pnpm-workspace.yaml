@@ -4,5 +4,3 @@ overrides:
   utf-8-validate: 5.0.10
 packages:
   - 'packages/*'
-patchedDependencies:
-  automd@0.4.3: patches/automd@0.4.3.patch

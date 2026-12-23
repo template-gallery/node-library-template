@@ -13,6 +13,7 @@ export const nodeConfig = defineConfig({
   format: ['esm', 'cjs'],
   platform: 'neutral',
   publint: true,
+  sourcemap: true,
   target: 'es2015',
   unused: true
 })
