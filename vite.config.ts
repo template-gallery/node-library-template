@@ -8,6 +8,9 @@ export default liangmi({
       },
       'build:vue': {
         command: 'vp run @heyq02/vue-library-template#build'
+      },
+      'build:react': {
+        command: 'vp run @heyq02/react-library-template#build'
       }
     }
   }

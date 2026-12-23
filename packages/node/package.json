@@ -1,7 +1,6 @@
 {
   "name": "@heyq02/node-library-template",
   "version": "0.0.7",
-  "private": true,
   "license": "MIT",
   "files": [
     "dist"

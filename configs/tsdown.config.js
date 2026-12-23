@@ -1,5 +1,4 @@
-import { defineConfig, mergeConfig } from 'tsdown'
-import Vue from 'unplugin-vue/rolldown'
+import { defineConfig } from 'tsdown'
 
 export const nodeConfig = defineConfig({
   attw: true,
@@ -17,20 +16,3 @@ export const nodeConfig = defineConfig({
   target: 'es2015',
   unused: true
 })
-
-export const vueConfig = mergeConfig(nodeConfig, {
-    attw: {
-      excludeEntrypoints: ['./style.css']
-    },
-    dts: {
-      generator: 'tsc',
-      tsc: {
-        vue: true
-      }
-    },
-    plugins: [
-      Vue({
-        isProduction: true
-      })
-    ]
-  })

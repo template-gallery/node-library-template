@@ -1,7 +1,6 @@
 {
   "name": "@heyq02/vue-library-template",
   "version": "0.0.7",
-  "private": true,
   "license": "MIT",
   "files": [
     "dist"
