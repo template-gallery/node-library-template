@@ -17,9 +17,9 @@ importers:
       '@liangmi/vp-config':
         specifier: 1.1.1
         version: 1.1.1(oxlint@1.98.0(vite-plus@1.11.1(@arethetypeswrong/core@0.18.5)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2))(@vitest/ui@5.1.2(vitest@5.1.2))(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(jiti@2.7.0)(less@4.9.1)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(@voidzero-dev/vite-plus-core@8.4.4001)(rolldown@1.5.1))(vue-tsc@3.4.4(typescript@6.0.3))))(vite-plus@1.11.1(@arethetypeswrong/core@0.18.5)(@types/node@26.6.12)(@vitest/coverage-v8@5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2))(@vitest/ui@5.1.2(vitest@5.1.2))(@volar/typescript@2.4.35(typescript@6.0.3))(@vue/language-core@3.4.4)(jiti@2.7.0)(less@4.9.1)(publint@0.3.25)(typescript@6.0.3)(unplugin-unused@0.6.0(@voidzero-dev/vite-plus-core@8.4.4001)(rolldown@1.5.1))(vue-tsc@3.4.4(typescript@6.0.3)))
-      '@tsconfig/node24':
-        specifier: 24.0.6
-        version: 24.0.6
+      '@tsconfig/node14':
+        specifier: 14.1.10
+        version: 14.1.10
       '@tsdown/css':
         specifier: 0.23.11
         version: 0.23.11(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)
@@ -533,8 +533,8 @@ packages:
     peerDependencies:
       '@testing-library/dom': '>=7.21.4'
 
-  '@tsconfig/node24@24.0.6':
-    resolution: {integrity: sha512-/SK4JuydRQLGSCq7+hbiQ8fdAVR4Suv5EcBvkIAG3zo3GbXQvGoSclz4olL12Ar4OpH8gwGYJ67P4wwQqBRxKw==}
+  '@tsconfig/node14@14.1.10':
+    resolution: {integrity: sha512-9b+RBUsLHwnJgBsVIpH147+J7MVsP9pU1RvJl1352HkmtnES4AaDJrVd94YhUtNg+NaGyoOejWq5o7T++0wPhg==}
 
   '@tsdown/css@0.23.11':
     resolution: {integrity: sha512-jKlWK5vbWNbp9Z2l8elIpbOnET5Fa2Z0tuKEAhQ5G079CtXOvmD9/dZNgOAkXt5pKfPZ1MWBW0owt16FmoZXFA==}
@@ -2026,7 +2026,7 @@ snapshots:
     dependencies:
       '@testing-library/dom': 10.4.2
 
-  '@tsconfig/node24@24.0.6': {}
+  '@tsconfig/node14@14.1.10': {}
 
   '@tsdown/css@0.23.11(jiti@2.7.0)(postcss@8.5.35)(tsdown@0.23.11)':
     dependencies:
