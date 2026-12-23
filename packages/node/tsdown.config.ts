@@ -1,1 +1,1 @@
-export { nodeConfig } from '../../configs/tsdown.config.js'
+export { nodeConfig as default } from '../../configs/tsdown.config.js'
