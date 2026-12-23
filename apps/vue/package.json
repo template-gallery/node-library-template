@@ -9,7 +9,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.5.48"
+    "vue": "^3.5.48",
+    "@heyq02/vue-library-template": "workspace:*",
+    "@heyq02/node-library-template": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",

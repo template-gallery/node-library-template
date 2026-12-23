@@ -11,7 +11,9 @@
   },
   "dependencies": {
     "react": "^19.3.1",
-    "react-dom": "^19.3.1"
+    "react-dom": "^19.3.1",
+    "@heyq02/react-library-template": "workspace:*",
+    "@heyq02/node-library-template": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
