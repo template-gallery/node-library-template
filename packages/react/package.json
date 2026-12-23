@@ -32,11 +32,8 @@
   "scripts": {
     "build": "tsdown"
   },
-  "dependencies": {
-    "react": "19.3.1"
-  },
   "peerDependencies": {
-    "react": "^16.0.0"
+    "react": "^16.8.0"
   },
   "engines": {
     "node": ">=14"

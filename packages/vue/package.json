@@ -32,9 +32,6 @@
   "scripts": {
     "build": "tsdown"
   },
-  "dependencies": {
-    "vue": "3.5.48"
-  },
   "peerDependencies": {
     "vue": "^3.0.0"
   },
