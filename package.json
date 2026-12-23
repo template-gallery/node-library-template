@@ -10,7 +10,8 @@
     "lint": "vp check",
     "prepublishOnly": "vp run build",
     "test": "vp test run",
-    "typecheck": "vp check"
+    "typecheck": "vp check",
+    "precheck": "vp run build"
   },
   "devDependencies": {
     "@arethetypeswrong/core": "0.18.5",
