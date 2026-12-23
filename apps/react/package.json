@@ -1,19 +1,19 @@
 {
   "name": "react",
-  "private": true,
   "version": "0.0.0",
+  "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
     "build": "tsc -b && vite build",
+    "dev": "vite",
     "lint": "oxlint",
     "preview": "vite preview"
   },
   "dependencies": {
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
+    "@heyq02/node-library-template": "workspace:*",
     "@heyq02/react-library-template": "workspace:*",
-    "@heyq02/node-library-template": "workspace:*"
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
