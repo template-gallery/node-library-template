@@ -1,8 +1,9 @@
-import { useState } from 'react'
+import React, { useState } from 'react'
+import type { ReactElement } from 'react'
 
 import './index.less'
 
-export function ReactComponent() {
+export function ReactComponent(): ReactElement {
   const [count, setCount] = useState(0)
   return (
     <div>

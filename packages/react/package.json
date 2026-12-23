@@ -33,7 +33,7 @@
     "build": "tsdown"
   },
   "peerDependencies": {
-    "react": "^16.8.0"
+    "react": ">=16.8.0"
   },
   "engines": {
     "node": ">=14"
