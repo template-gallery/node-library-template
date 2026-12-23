@@ -1,54 +1,12 @@
 {
-  "name": "@heyq02/node-library-template",
+  "name": "@heyq02/npm-library-template",
   "version": "0.0.7",
-  "description": "This is a minimum template for developing Node.js package.",
-  "keywords": [
-    "library",
-    "nodejs",
-    "vite-plus-starter"
-  ],
-  "homepage": "https://github.com/template-gallery/node-library-template#readme",
-  "bugs": {
-    "url": "https://github.com/template-gallery/node-library-template",
-    "email": "heyq02@icloud.com"
-  },
-  "license": "MIT",
-  "author": "HEY5 <heyq02@icloud.com> (https://heyq02.com/)",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/template-gallery/node-library-template.git"
-  },
-  "files": [
-    "dist"
-  ],
+  "private": true,
   "type": "module",
-  "sideEffects": false,
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
-  "types": "./dist/index.d.cts",
-  "typesVersions": {
-    "<4.7": {
-      "*": [
-        "./dist/index.d.ts"
-      ]
-    }
-  },
-  "exports": {
-    ".": {
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs"
-    },
-    "./package.json": "./package.json"
-  },
-  "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org/"
-  },
   "scripts": {
-    "build": "vp pack",
+    "build": "vp run build:node && vp run build:vue",
     "check": "vp check",
     "coverage": "vp test --coverage",
-    "example": "vpx ./src/example.ts",
     "lint": "vp check",
     "prepublishOnly": "vp run build",
     "test": "vp test run",
@@ -58,16 +16,19 @@
     "@arethetypeswrong/core": "0.18.5",
     "@liangmi/vp-config": "1.1.1",
     "@tsconfig/node24": "24.0.6",
+    "@tsdown/css": "0.23.11",
     "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
     "@vitest/coverage-v8": "5.1.2",
     "automd": "0.4.3",
+    "less": "4.9.1",
     "publint": "0.3.25",
-    "typescript": "7.1.2",
+    "tsdown": "0.23.11",
+    "typescript": "6.0.3",
     "unplugin-unused": "0.6.0",
-    "vite-plus": "1.11.1"
-  },
-  "engines": {
-    "node": ">=14"
+    "unplugin-vue": "8.0.1",
+    "vite-plus": "1.11.1",
+    "vue-tsc": "3.4.4"
   },
   "packageManager": "pnpm@10.34.9"
 }
