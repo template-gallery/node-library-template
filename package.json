@@ -8,10 +8,10 @@
     "check": "vp check",
     "coverage": "vp test --coverage",
     "lint": "vp check",
+    "precheck": "vp run build",
     "prepublishOnly": "vp run build",
     "test": "vp test run",
-    "typecheck": "vp check",
-    "precheck": "vp run build"
+    "typecheck": "vp check"
   },
   "devDependencies": {
     "@arethetypeswrong/core": "0.18.5",
